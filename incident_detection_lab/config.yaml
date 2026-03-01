@@ -1,0 +1,23 @@
+database:
+  path: data/security_logs.db
+
+log_format:
+  # Expected lines like:
+  # [2026-03-01 12:30:11] 192.168.1.5 FAILED LOGIN user=admin method=ssh
+  timestamp_format: "%Y-%m-%d %H:%M:%S"
+
+detections:
+  brute_force:
+    window_seconds: 300
+    fail_threshold: 6
+    technique: T1110
+  success_after_failures:
+    min_failures_before_success: 4
+    technique_sequence: [T1110, T1078]
+  port_scan:
+    window_seconds: 120
+    unique_ports_threshold: 10
+    technique: T1046
+
+reporting:
+  out_dir: output

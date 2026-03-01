@@ -1,0 +1,318 @@
+{
+  "case_name": "Demo Case - Credential Attack",
+  "generated_utc": "2026-03-01T08:47:09.963068Z",
+  "summary": {
+    "total_alerts": 45,
+    "high": 1,
+    "medium": 44,
+    "low": 0
+  },
+  "top_findings": [
+    {
+      "created_utc": "2026-03-01T08:47:00.437265Z",
+      "type": "BRUTE_FORCE_SUSPECTED",
+      "severity": "high",
+      "src_ip": "10.0.0.21",
+      "details": "6 failed logins within 300s (threshold=6).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        }
+      ],
+      "risk_score": 9,
+      "first_seen": "2026-03-01T08:16:25",
+      "last_seen": "2026-03-01T08:16:40"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437839Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "10.0.0.21",
+      "details": "Successful login after 4 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:54:40"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437832Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "10.0.0.21",
+      "details": "Successful login after 6 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:51:04"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437825Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "10.0.0.21",
+      "details": "Successful login after 5 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:49:04"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437817Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "10.0.0.21",
+      "details": "Successful login after 5 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:44:22"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437810Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "172.16.0.9",
+      "details": "Successful login after 4 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:43:28"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437803Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "10.0.0.21",
+      "details": "Successful login after 4 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:42:47"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437797Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "10.0.0.21",
+      "details": "Successful login after 5 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:41:59"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437790Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "10.0.0.21",
+      "details": "Successful login after 8 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:41:05"
+    },
+    {
+      "created_utc": "2026-03-01T08:47:00.437785Z",
+      "type": "SUCCESS_AFTER_FAILURES",
+      "severity": "medium",
+      "src_ip": "203.0.113.44",
+      "details": "Successful login after 4 failures (min=4).",
+      "mitre": [
+        {
+          "id": "T1110",
+          "name": "Brute Force",
+          "tactics": [
+            "Credential Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1110/"
+        },
+        {
+          "id": "T1078",
+          "name": "Valid Accounts",
+          "tactics": [
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ],
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "risk_score": 6,
+      "first_seen": null,
+      "last_seen": "2026-03-01T08:41:04"
+    }
+  ],
+  "timeline_notes": [
+    "2026-03-01T08:47:00.437265Z: BRUTE_FORCE_SUSPECTED from 10.0.0.21 (severity=high, score=9, tactics=Credential Access)",
+    "2026-03-01T08:47:00.437839Z: SUCCESS_AFTER_FAILURES from 10.0.0.21 (severity=medium, score=6, tactics=Credential Access, Defense Evasion, Initial Access, Persistence, Privilege Escalation)",
+    "2026-03-01T08:47:00.437832Z: SUCCESS_AFTER_FAILURES from 10.0.0.21 (severity=medium, score=6, tactics=Credential Access, Defense Evasion, Initial Access, Persistence, Privilege Escalation)",
+    "2026-03-01T08:47:00.437825Z: SUCCESS_AFTER_FAILURES from 10.0.0.21 (severity=medium, score=6, tactics=Credential Access, Defense Evasion, Initial Access, Persistence, Privilege Escalation)",
+    "2026-03-01T08:47:00.437817Z: SUCCESS_AFTER_FAILURES from 10.0.0.21 (severity=medium, score=6, tactics=Credential Access, Defense Evasion, Initial Access, Persistence, Privilege Escalation)"
+  ]
+}
